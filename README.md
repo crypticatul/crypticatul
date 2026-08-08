@@ -39,8 +39,6 @@ My obsession: **autonomous, goal-driven AI agents** that plan, reason, use tools
 
 ## 🤖 Agentic AI — What I Build
 
-<img src="./thoughtworks-gif_dribbble.gif" height="240px" align="right" />
-
 | Capability | What it means in production |
 |---|---|
 | 🧩 **Multi-Agent Orchestration** | Planner–executor–critic topologies, supervisor graphs, agent handoffs |
@@ -50,8 +48,6 @@ My obsession: **autonomous, goal-driven AI agents** that plan, reason, use tools
 | 🧪 **Evals & Observability** | Trace-level debugging, LLM-as-judge, regression suites, cost/latency budgets |
 | 🧑‍⚖️ **Human-in-the-Loop** | Approval gates, escalation paths, confidence-based routing |
 | 🧠 **Memory Architectures** | Episodic + semantic memory, vector stores, session state, knowledge graphs |
-
-<br clear="right"/>
 
 ---
 
