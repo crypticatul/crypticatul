@@ -173,11 +173,11 @@ AI-powered developmental screening and voice-guided home therapy for children ag
 
 <div align="center">
 
-<img src="./metrics-overview.svg" width="95%" alt="Profile Overview — rank, repo stats, lines of code, achievements" />
+<img src="https://raw.githubusercontent.com/Cognitiev/profile-metrics/main/metrics-overview.svg" width="95%" alt="Profile Overview — rank, repo stats, lines of code, achievements" />
 
 <br/><br/>
 
-<img src="./metrics-languages.svg" width="60%" alt="Language Breakdown" />
+<img src="https://raw.githubusercontent.com/Cognitiev/profile-metrics/main/metrics-languages.svg" width="60%" alt="Language Breakdown" />
 
 <br/><br/>
 
@@ -189,7 +189,7 @@ AI-powered developmental screening and voice-guided home therapy for children ag
 
 <div align="center">
 
-<img src="./github-metrics.svg" width="95%" alt="Full Dashboard — 3D commit calendar, push activity, commit-hour heatmap, notable contributions" />
+<img src="https://raw.githubusercontent.com/Cognitiev/profile-metrics/main/github-metrics.svg" width="95%" alt="Full Dashboard — 3D commit calendar, push activity, commit-hour heatmap, notable contributions" />
 
 </div>
 
@@ -198,9 +198,9 @@ AI-powered developmental screening and voice-guided home therapy for children ag
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/crypticatul/crypticatul/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/crypticatul/crypticatul/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/crypticatul/crypticatul/output/github-contribution-grid-snake.svg" alt="Contribution Snake" width="95%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cognitiev/profile-metrics/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cognitiev/profile-metrics/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/Cognitiev/profile-metrics/output/github-contribution-grid-snake.svg" alt="Contribution Snake" width="95%" />
 </picture>
 
 </div>
