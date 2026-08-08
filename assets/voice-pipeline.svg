@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 96" role="img" aria-label="Vaani real-time voice pipeline: caller audio flows through speech-to-text, LLM agent, then text-to-speech, back to the caller with sub-second latency.">
+  <style>
+    .sans { font-family: "Avenir Next", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .lbl { font-size: 10px; letter-spacing: 2px; font-weight: 600; fill: #97907F; }
+    .stage { fill: none; stroke: #97907F; stroke-width: 1.3; }
+    .wire { stroke: #97907F; stroke-width: 1.1; opacity: .45; }
+
+    .bar { transform-origin: center 48px; animation: eq 1.1s ease-in-out infinite; }
+    .b2 { animation-delay: .15s; } .b3 { animation-delay: .3s; } .b4 { animation-delay: .45s; }
+    @keyframes eq { 0%, 100% { transform: scaleY(.35); } 50% { transform: scaleY(1); } }
+
+    .think { animation: think 1.8s ease-in-out infinite; }
+    .t2 { animation-delay: .25s; } .t3 { animation-delay: .5s; }
+    @keyframes think { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .bar { animation: none; transform: scaleY(.7); }
+      .think { animation: none; opacity: .7; }
+      .pkt { display: none; }
+    }
+  </style>
+
+  <defs>
+    <path id="w1" d="M96,48 L232,48" pathLength="1"/>
+    <path id="w2" d="M356,48 L472,48" pathLength="1"/>
+    <path id="w3" d="M596,48 L708,48" pathLength="1"/>
+    <path id="w4" d="M832,48 L928,48" pathLength="1"/>
+  </defs>
+
+  <!-- Caller -->
+  <g>
+    <rect class="bar"    x="52" y="34" width="3" height="28" rx="1.5" fill="#C05621"/>
+    <rect class="bar b2" x="60" y="30" width="3" height="36" rx="1.5" fill="#C05621"/>
+    <rect class="bar b3" x="68" y="36" width="3" height="24" rx="1.5" fill="#C05621"/>
+    <rect class="bar b4" x="76" y="32" width="3" height="32" rx="1.5" fill="#C05621"/>
+    <text class="sans lbl" x="64" y="86" text-anchor="middle">CALLER</text>
+  </g>
+
+  <use href="#w1" class="wire"/>
+
+  <!-- STT -->
+  <g>
+    <rect class="stage" x="240" y="28" width="108" height="40" rx="3"/>
+    <text class="sans lbl" x="294" y="52" text-anchor="middle">DEEPGRAM STT</text>
+    <text class="sans lbl" x="294" y="86" text-anchor="middle" opacity=".55">STREAMING</text>
+  </g>
+
+  <use href="#w2" class="wire"/>
+
+  <!-- LLM agent -->
+  <g>
+    <rect class="stage" x="480" y="24" width="108" height="48" rx="24" stroke="#C05621" stroke-width="1.6"/>
+    <circle class="think"    cx="518" cy="48" r="3" fill="#C05621"/>
+    <circle class="think t2" cx="534" cy="48" r="3" fill="#C05621"/>
+    <circle class="think t3" cx="550" cy="48" r="3" fill="#C05621"/>
+    <text class="sans lbl" x="534" y="86" text-anchor="middle">LLM AGENT + MCP TOOLS</text>
+  </g>
+
+  <use href="#w3" class="wire"/>
+
+  <!-- TTS -->
+  <g>
+    <rect class="stage" x="716" y="28" width="108" height="40" rx="3"/>
+    <text class="sans lbl" x="770" y="52" text-anchor="middle">CARTESIA TTS</text>
+    <text class="sans lbl" x="770" y="86" text-anchor="middle" opacity=".55">BARGE-IN AWARE</text>
+  </g>
+
+  <use href="#w4" class="wire"/>
+
+  <!-- Response -->
+  <g>
+    <rect class="bar b3" x="940" y="34" width="3" height="28" rx="1.5" fill="#97907F"/>
+    <rect class="bar b4" x="948" y="30" width="3" height="36" rx="1.5" fill="#97907F"/>
+    <rect class="bar"    x="956" y="36" width="3" height="24" rx="1.5" fill="#97907F"/>
+    <text class="sans lbl" x="950" y="86" text-anchor="middle">&lt; 1s</text>
+  </g>
+
+  <!-- Packets flowing left to right -->
+  <circle class="pkt" r="2.6" fill="#C05621" opacity="0">
+    <animateMotion dur="1.4s" begin="0s" repeatCount="indefinite" rotate="none"><mpath xlink:href="#w1" href="#w1"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="1.4s" begin="0s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="pkt" r="2.6" fill="#C05621" opacity="0">
+    <animateMotion dur="1.4s" begin=".35s" repeatCount="indefinite" rotate="none"><mpath xlink:href="#w2" href="#w2"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="1.4s" begin=".35s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="pkt" r="2.6" fill="#C05621" opacity="0">
+    <animateMotion dur="1.4s" begin=".7s" repeatCount="indefinite" rotate="none"><mpath xlink:href="#w3" href="#w3"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="1.4s" begin=".7s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="pkt" r="2.6" fill="#C05621" opacity="0">
+    <animateMotion dur="1.4s" begin="1.05s" repeatCount="indefinite" rotate="none"><mpath xlink:href="#w4" href="#w4"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="1.4s" begin="1.05s" repeatCount="indefinite"/>
+  </circle>
+</svg>

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 280" role="img" aria-label="Atul Singh — builds autonomous agent systems. Diagram of a supervisor agent orchestrating plan, act and reflect agents.">
+  <style>
+    .sans { font-family: "Avenir Next", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .serif { font-family: Georgia, "Iowan Old Style", "Times New Roman", serif; }
+
+    .rise { opacity: 0; animation: rise .7s cubic-bezier(.22,1,.36,1) forwards; }
+    .d1 { animation-delay: .05s; }
+    .d2 { animation-delay: .18s; }
+    .d3 { animation-delay: .31s; }
+    .d4 { animation-delay: .44s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+    .rule { transform: scaleX(0); transform-origin: 64px 0; animation: rule .9s cubic-bezier(.16,1,.3,1) .5s forwards; }
+    @keyframes rule { to { transform: scaleX(1); } }
+
+    .edge { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1s cubic-bezier(.25,1,.5,1) forwards; }
+    .e1 { animation-delay: .55s; }
+    .e2 { animation-delay: .72s; }
+    .e3 { animation-delay: .89s; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+
+    .node { opacity: 0; animation: pop .5s cubic-bezier(.22,1,.36,1) forwards; }
+    .n0 { animation-delay: .5s; }
+    .n1 { animation-delay: 1.1s; }
+    .n2 { animation-delay: 1.25s; }
+    .n3 { animation-delay: 1.4s; }
+    @keyframes pop { to { opacity: 1; } }
+
+    .breathe { animation: breathe 4s ease-in-out 2.2s infinite; }
+    @keyframes breathe { 0%, 100% { opacity: .3; } 50% { opacity: .85; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .rise, .node { opacity: 1; animation: none; }
+      .rule { transform: none; animation: none; }
+      .edge { stroke-dashoffset: 0; animation: none; }
+      .breathe { animation: none; opacity: .5; }
+      .pulse { display: none; }
+    }
+  </style>
+
+  <rect width="1000" height="280" fill="#191712"/>
+  <rect x=".5" y=".5" width="999" height="279" fill="none" stroke="#332E24"/>
+
+  <defs>
+    <pattern id="dotsD" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#F3EDE0" opacity=".08"/>
+    </pattern>
+    <path id="e1d" d="M706,126 C770,92 806,74 862,66" pathLength="1"/>
+    <path id="e2d" d="M710,140 C780,142 840,146 906,148" pathLength="1"/>
+    <path id="e3d" d="M704,156 C766,190 806,208 855,221" pathLength="1"/>
+  </defs>
+
+  <rect x="580" y="16" width="404" height="248" fill="url(#dotsD)"/>
+
+  <!-- Left: identity -->
+  <text class="sans rise d1" x="64" y="88" font-size="12" letter-spacing="3.5" fill="#E08A4C" font-weight="600">FOUNDER &amp; CEO — COGNITIEV</text>
+  <text class="serif rise d2" x="64" y="146" font-size="58" font-weight="700" fill="#F3EDE0">Atul Singh</text>
+  <text class="serif rise d3" x="64" y="180" font-size="21" font-style="italic" fill="#A79C89">Autonomous agents, shipped to production.</text>
+  <rect class="rule" x="64" y="202" width="300" height="1.5" fill="#E08A4C" opacity=".55"/>
+  <text class="sans rise d4" x="64" y="232" font-size="11" letter-spacing="2.6" fill="#A79C89" font-weight="600">VOICE AGENTS &#183; AGENTIC RAG &#183; MCP TOOLCHAINS</text>
+
+  <!-- Right: orchestration graph -->
+  <use href="#e1d" class="edge e1" fill="none" stroke="#4C4536" stroke-width="1.4"/>
+  <use href="#e2d" class="edge e2" fill="none" stroke="#4C4536" stroke-width="1.4"/>
+  <use href="#e3d" class="edge e3" fill="none" stroke="#4C4536" stroke-width="1.4"/>
+
+  <g class="node n0">
+    <circle class="breathe" cx="680" cy="140" r="36" fill="none" stroke="#E08A4C" stroke-width="1" opacity=".3"/>
+    <circle cx="680" cy="140" r="28" fill="#191712" stroke="#F3EDE0" stroke-width="1.6"/>
+    <circle cx="680" cy="140" r="6" fill="#E08A4C"/>
+    <text class="sans" x="680" y="200" font-size="10" letter-spacing="2.2" fill="#A79C89" text-anchor="middle" font-weight="600">SUPERVISOR</text>
+  </g>
+
+  <g class="node n1">
+    <circle cx="880" cy="62" r="18" fill="#191712" stroke="#8D8471" stroke-width="1.4"/>
+    <text class="sans" x="880" y="97" font-size="10" letter-spacing="2.2" fill="#A79C89" text-anchor="middle" font-weight="600">PLAN</text>
+  </g>
+  <g class="node n2">
+    <circle cx="925" cy="148" r="18" fill="#191712" stroke="#8D8471" stroke-width="1.4"/>
+    <text class="sans" x="925" y="183" font-size="10" letter-spacing="2.2" fill="#A79C89" text-anchor="middle" font-weight="600">ACT</text>
+  </g>
+  <g class="node n3">
+    <circle cx="872" cy="228" r="18" fill="#191712" stroke="#8D8471" stroke-width="1.4"/>
+    <text class="sans" x="872" y="263" font-size="10" letter-spacing="2.2" fill="#A79C89" text-anchor="middle" font-weight="600">REFLECT</text>
+  </g>
+
+  <!-- Dispatch pulses -->
+  <circle class="pulse" r="3" fill="#E08A4C" opacity="0">
+    <animateMotion dur="2.6s" begin="1.7s" repeatCount="indefinite" rotate="none"><mpath xlink:href="#e1d" href="#e1d"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.85;1" dur="2.6s" begin="1.7s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="pulse" r="3" fill="#E08A4C" opacity="0">
+    <animateMotion dur="2.6s" begin="2.15s" repeatCount="indefinite" rotate="none"><mpath xlink:href="#e2d" href="#e2d"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.85;1" dur="2.6s" begin="2.15s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="pulse" r="3" fill="#E08A4C" opacity="0">
+    <animateMotion dur="2.6s" begin="2.6s" repeatCount="indefinite" rotate="none"><mpath xlink:href="#e3d" href="#e3d"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.85;1" dur="2.6s" begin="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Reflection feeds back to the supervisor -->
+  <circle class="pulse" r="2.6" fill="#8D8471" opacity="0">
+    <animateMotion dur="3.2s" begin="3.4s" repeatCount="indefinite" rotate="none" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath xlink:href="#e3d" href="#e3d"/></animateMotion>
+    <animate attributeName="opacity" values="0;.9;.9;0" keyTimes="0;.15;.85;1" dur="3.2s" begin="3.4s" repeatCount="indefinite"/>
+  </circle>
+</svg>

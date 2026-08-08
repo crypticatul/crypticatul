@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3200&pause=900&color=00D9FF&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Atul+Singh+%F0%9F%91%8B;Founder+%40+Cognitiev+%7C+Agentic+AI+Architect;Building+Autonomous+Multi-Agent+Systems;Turning+LLMs+into+Production-Grade+Agents" alt="Typing SVG" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <img src="./assets/hero-light.svg" width="100%" alt="Atul Singh — Founder & CEO of Cognitiev. Autonomous agents, shipped to production." />
+</picture>
 
 <br/>
 
@@ -59,6 +62,8 @@ My obsession: **autonomous, goal-driven AI agents** that plan, reason, use tools
 ### 🎙️ Cognitiev AI Studio — Enterprise Omnichannel Agentic AI Platform
 
 Real-time, telephony-grade conversational AI agents that handle live phone calls, IVR flows, voicemail detection, and outbound dialing — with sub-second latency.
+
+<img src="./assets/voice-pipeline.svg" width="100%" alt="Live voice pipeline: caller audio streams through Deepgram STT into the LLM agent with MCP tools, out through Cartesia TTS — round trip under one second." />
 
 | Layer | Stack |
 |---|---|
