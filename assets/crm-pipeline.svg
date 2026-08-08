@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 96" role="img" aria-label="Cognitiev CRM pipeline: QR lead capture flows into AI scoring, through the lead pipeline stages, into analytics dashboards and revenue growth.">
+  <style>
+    .sans { font-family: "Avenir Next", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .lbl { font-size: 10px; letter-spacing: 2px; font-weight: 600; fill: #97907F; }
+    .stage { fill: none; stroke: #97907F; stroke-width: 1.3; }
+    .wire { stroke: #97907F; stroke-width: 1.1; opacity: .45; }
+
+    .qr { animation: qr 2.4s ease-in-out infinite; }
+    @keyframes qr { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+
+    .col { animation: col 1.8s ease-in-out infinite; }
+    .c2 { animation-delay: .3s; } .c3 { animation-delay: .6s; }
+    @keyframes col { 0%, 100% { opacity: .25; } 33% { opacity: 1; } }
+
+    .vbar { transform-origin: center 60px; animation: grow 2.2s cubic-bezier(.22,1,.36,1) infinite; }
+    .v2 { animation-delay: .2s; } .v3 { animation-delay: .4s; } .v4 { animation-delay: .6s; }
+    @keyframes grow { 0% { transform: scaleY(.2); } 45%, 70% { transform: scaleY(1); } 100% { transform: scaleY(.2); } }
+
+    .trend { stroke-dasharray: 1; stroke-dashoffset: 1; animation: trend 2.8s cubic-bezier(.25,1,.5,1) infinite; }
+    @keyframes trend { 0% { stroke-dashoffset: 1; } 50%, 78% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .qr, .col { animation: none; opacity: .8; }
+      .vbar { animation: none; transform: scaleY(.8); }
+      .trend { animation: none; stroke-dashoffset: 0; }
+      .pkt { display: none; }
+    }
+  </style>
+
+  <defs>
+    <path id="cw1" d="M96,48 L232,48" pathLength="1"/>
+    <path id="cw2" d="M356,48 L472,48" pathLength="1"/>
+    <path id="cw3" d="M596,48 L708,48" pathLength="1"/>
+    <path id="cw4" d="M832,48 L928,48" pathLength="1"/>
+  </defs>
+
+  <!-- Lead capture: QR -->
+  <g>
+    <rect x="46" y="30" width="36" height="36" rx="2.5" fill="none" stroke="#97907F" stroke-width="1.3"/>
+    <rect class="qr" x="51" y="35" width="8" height="8" fill="#C05621"/>
+    <rect class="qr" x="69" y="35" width="8" height="8" fill="#97907F" style="animation-delay:.4s"/>
+    <rect class="qr" x="51" y="53" width="8" height="8" fill="#97907F" style="animation-delay:.8s"/>
+    <rect class="qr" x="64" y="50" width="5" height="5" fill="#C05621" style="animation-delay:1.2s"/>
+    <rect class="qr" x="72" y="56" width="5" height="5" fill="#97907F" style="animation-delay:1.6s"/>
+    <text class="sans lbl" x="64" y="86" text-anchor="middle">QR LEADS</text>
+  </g>
+
+  <use href="#cw1" class="wire"/>
+
+  <!-- AI scoring -->
+  <g>
+    <rect class="stage" x="240" y="28" width="108" height="40" rx="3"/>
+    <text class="sans lbl" x="294" y="52" text-anchor="middle">AI SCORING</text>
+    <text class="sans lbl" x="294" y="86" text-anchor="middle" opacity=".55">PRIORITY RANK</text>
+  </g>
+
+  <use href="#cw2" class="wire"/>
+
+  <!-- Pipeline stages -->
+  <g>
+    <rect class="stage" x="480" y="24" width="108" height="48" rx="24" stroke="#C05621" stroke-width="1.6"/>
+    <rect class="col"    x="506" y="42" width="12" height="12" rx="2" fill="#C05621"/>
+    <rect class="col c2" x="528" y="42" width="12" height="12" rx="2" fill="#C05621"/>
+    <rect class="col c3" x="550" y="42" width="12" height="12" rx="2" fill="#C05621"/>
+    <text class="sans lbl" x="534" y="86" text-anchor="middle">LEAD PIPELINE · STAGE FLOW</text>
+  </g>
+
+  <use href="#cw3" class="wire"/>
+
+  <!-- Analytics -->
+  <g>
+    <rect class="stage" x="716" y="28" width="108" height="40" rx="3"/>
+    <rect class="vbar"    x="746" y="38" width="7" height="22" rx="1" fill="#97907F"/>
+    <rect class="vbar v2" x="760" y="42" width="7" height="18" rx="1" fill="#97907F"/>
+    <rect class="vbar v3" x="774" y="34" width="7" height="26" rx="1" fill="#C05621"/>
+    <rect class="vbar v4" x="788" y="44" width="7" height="16" rx="1" fill="#97907F"/>
+    <text class="sans lbl" x="770" y="86" text-anchor="middle">ANALYTICS</text>
+  </g>
+
+  <use href="#cw4" class="wire"/>
+
+  <!-- Growth -->
+  <g>
+    <polyline class="trend" points="934,62 946,50 954,56 968,36" fill="none" stroke="#C05621" stroke-width="1.6" pathLength="1"/>
+    <path d="M968,36 l-7,1 M968,36 l-1,7" stroke="#C05621" stroke-width="1.4" opacity=".8"/>
+    <text class="sans lbl" x="950" y="86" text-anchor="middle">GROWTH</text>
+  </g>
+
+  <!-- Packets -->
+  <circle class="pkt" r="2.6" fill="#C05621" opacity="0">
+    <animateMotion dur="1.4s" begin="0s" repeatCount="indefinite" rotate="none"><mpath xlink:href="#cw1" href="#cw1"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="1.4s" begin="0s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="pkt" r="2.6" fill="#C05621" opacity="0">
+    <animateMotion dur="1.4s" begin=".35s" repeatCount="indefinite" rotate="none"><mpath xlink:href="#cw2" href="#cw2"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="1.4s" begin=".35s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="pkt" r="2.6" fill="#C05621" opacity="0">
+    <animateMotion dur="1.4s" begin=".7s" repeatCount="indefinite" rotate="none"><mpath xlink:href="#cw3" href="#cw3"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="1.4s" begin=".7s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="pkt" r="2.6" fill="#C05621" opacity="0">
+    <animateMotion dur="1.4s" begin="1.05s" repeatCount="indefinite" rotate="none"><mpath xlink:href="#cw4" href="#cw4"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="1.4s" begin="1.05s" repeatCount="indefinite"/>
+  </circle>
+</svg>

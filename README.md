@@ -73,17 +73,19 @@ Real-time, telephony-grade conversational AI agents that handle live phone calls
 
 Full-stack CRM with an agentic AI roadmap — lead pipelines, QR-based engagement, and analytics dashboards.
 
+<img src="./assets/crm-pipeline.svg" width="100%" alt="CRM pipeline: QR lead capture flows into AI scoring, through pipeline stages, into analytics and revenue growth." />
+
 | Layer | Stack |
 |---|---|
 | 🏗️ **App** | Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS 4 |
 | 🗄️ **Data** | Prisma · PostgreSQL · Zod validation · JWT auth (jose) |
 | 📈 **Product** | Recharts analytics · QR code workflows · Dockerized dev environment |
 
-### 🩺 Doctor Cognitiev — AI Healthcare Companion
+### 🩺 [Doctor Cognitiev](https://doctor.cognitiev.com/) — Early Detection. Brighter Futures.
 
-Early diagnosis and continuous home therapy for neuro-divergent children — recognized by medical professionals.
+AI-powered developmental screening and voice-guided home therapy for children aged 0–6 — built on validated clinical instruments (M-CHAT-R, Vanderbilt), with Red-Amber-Green risk triage, multi-language caregiver guidance, and DPDP-compliant data governance. Recognized by medical professionals.
 
-<br/>
+<img src="./assets/doctor-pathway.svg" width="100%" alt="Doctor Cognitiev care pathway: voice screening, AI analysis with M-CHAT-R and Vanderbilt, red-amber-green risk triage, personalized voice therapy at home, longitudinal progress tracking for ages 0 to 6." />
 
 ---
 
