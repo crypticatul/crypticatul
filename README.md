@@ -173,11 +173,7 @@ AI-powered developmental screening and voice-guided home therapy for children ag
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Cognitiev/profile-metrics/main/metrics-overview.svg" width="95%" alt="Profile Overview — rank, repo stats, lines of code, achievements" />
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/Cognitiev/profile-metrics/main/metrics-languages.svg" width="60%" alt="Language Breakdown" />
+<img src="https://raw.githubusercontent.com/Cognitiev/profile-metrics/main/metrics-overview.svg" width="95%" alt="Profile overview and language breakdown by bytes" />
 
 <br/><br/>
 
@@ -185,11 +181,11 @@ AI-powered developmental screening and voice-guided home therapy for children ag
 
 </div>
 
-### 📈 Commit Activity & Coding Habits
+### 📈 Commit Volume & Year in Review
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Cognitiev/profile-metrics/main/github-metrics.svg" width="95%" alt="Full Dashboard — 3D commit calendar, push activity, commit-hour heatmap, notable contributions" />
+<img src="https://raw.githubusercontent.com/Cognitiev/profile-metrics/main/github-metrics.svg" width="95%" alt="Contribution totals and full-year isometric commit calendar" />
 
 </div>
 
