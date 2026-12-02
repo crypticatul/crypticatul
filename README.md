@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <img src="./assets/hero-light.svg" width="100%" alt="Atul Singh — Founder & CEO of Cognitiev. Autonomous agents, shipped to production." />
+  <img src="./assets/hero-light.svg" width="100%" alt="Atul Singh — Founder & CTO of Cognitiev. Autonomous agents, shipped to production." />
 </picture>
 
 <br/>
