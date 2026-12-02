@@ -20,7 +20,7 @@
 
 <img src="./AtulDp3_2.png" height="260px" align="right" />
 
-I'm **Atul Singh** — **Founder & CEO of [Cognitiev](https://cognitiev.com/)** 🚀 — and a hands-on builder in the **Agentic AI** space. I've bootstrapped Cognitiev from zero to a portfolio of production AI products — lean, resourceful, and without external funding — while shipping code every single day.
+I'm **Atul Singh** — **Founder & CTO of [Cognitiev](https://cognitiev.com/)** 🚀 — and a hands-on builder in the **Agentic AI** space. I've bootstrapped Cognitiev from zero to a portfolio of production AI products — lean, resourceful, and without external funding — while shipping code every single day.
 
 My obsession: **autonomous, goal-driven AI agents** that plan, reason, use tools, collaborate, and self-correct. I design multi-agent architectures that go beyond chat — systems that *do work*: orchestrating workflows, grounding themselves in enterprise data, and operating safely with humans in the loop.
 
